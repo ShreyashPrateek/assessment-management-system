@@ -1,0 +1,82 @@
+{
+  "as_hr_02": {
+    "name": "Health & Fitness Assessment",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Assessment Overview",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "id": "vitals",
+        "title": "Key Body Vitals",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "id": "heart",
+        "title": "Heart Health",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "id": "stress",
+        "title": "Stress Level",
+        "order": 4,
+        "enabled": true
+      },
+      {
+        "id": "fitness",
+        "title": "Fitness Levels",
+        "order": 5,
+        "enabled": true
+      },
+      {
+        "id": "posture",
+        "title": "Posture Analysis",
+        "order": 6,
+        "enabled": true
+      },
+      {
+        "id": "composition",
+        "title": "Body Composition",
+        "order": 7,
+        "enabled": true
+      }
+    ],
+    "layout": "comprehensive",
+    "colorScheme": "blue"
+  },
+  "as_card_01": {
+    "name": "Cardiac Assessment",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Assessment Overview",
+        "order": 1,
+        "enabled": true
+      },
+      {
+        "id": "vitals",
+        "title": "Key Body Vitals",
+        "order": 2,
+        "enabled": true
+      },
+      {
+        "id": "cardiovascular",
+        "title": "Cardiovascular Endurance",
+        "order": 3,
+        "enabled": true
+      },
+      {
+        "id": "composition",
+        "title": "Body Composition",
+        "order": 4,
+        "enabled": true
+      }
+    ],
+    "layout": "focused",
+    "colorScheme": "red"
+  }
+}

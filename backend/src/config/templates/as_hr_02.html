@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health & Fitness Assessment Report</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; background: #fff; }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        .header { text-align: center; border-bottom: 3px solid #3b82f6; padding-bottom: 20px; margin-bottom: 30px; }
+        .header h1 { color: #1e40af; font-size: 28px; margin-bottom: 10px; }
+        .header .subtitle { color: #6b7280; font-size: 16px; }
+        .patient-info { background: #f8fafc; padding: 20px; border-radius: 8px; margin-bottom: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+        .patient-info .info-item { display: flex; justify-content: space-between; }
+        .patient-info .label { font-weight: bold; color: #374151; }
+        .patient-info .value { color: #1f2937; }
+        .section { margin-bottom: 25px; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; }
+        .section-title { background: #3b82f6; color: white; padding: 15px; font-size: 18px; font-weight: bold; }
+        .section-content { padding: 20px; }
+        .field-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #f3f4f6; }
+        .field-item:last-child { border-bottom: none; }
+        .field-label { font-weight: 600; color: #374151; text-transform: capitalize; }
+        .field-value { font-weight: bold; padding: 4px 8px; border-radius: 4px; background: #f9fafb; }
+        .overview-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .overview-card { background: #f8fafc; padding: 20px; border-radius: 8px; text-align: center; border-left: 4px solid #3b82f6; }
+        .overview-card .metric { font-size: 32px; font-weight: bold; margin-bottom: 5px; }
+        .overview-card .label { color: #6b7280; font-size: 14px; }
+        .footer { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #e5e7eb; color: #6b7280; font-size: 12px; }
+        @media print { body { -webkit-print-color-adjust: exact; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>{{assessment_name}}</h1>
+            <div class="subtitle">Comprehensive Health & Fitness Analysis</div>
+            <div class="subtitle">Generated on {{timestamp}}</div>
+        </div>
+
+        <div class="patient-info">
+            <div class="info-item">
+                <span class="label">Session ID:</span>
+                <span class="value">{{session_id}}</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Gender:</span>
+                <span class="value">{{gender}}</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Height:</span>
+                <span class="value">{{height}} cm</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Weight:</span>
+                <span class="value">{{weight}} kg</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Assessment Overview</div>
+            <div class="section-content">
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <div class="metric" style="color: {{overall_score_color}}">{{overall_score}}</div>
+                        <div class="label">Overall Score (%)</div>
+                    </div>
+                    <div class="overview-card">
+                        <div class="metric" style="color: {{wellness_score_color}}">{{wellness_score}}</div>
+                        <div class="label">Wellness Score</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        {{sections}}
+
+        <div class="footer">
+            <p>This report was generated automatically by the Management System</p>
+            <p>Report ID: {{session_id}} | Generated: {{timestamp}}</p>
+        </div>
+    </div>
+</body>
+</html>

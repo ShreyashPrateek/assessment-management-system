@@ -1,0 +1,101 @@
+{
+  "fields": {
+    "overall_score": {
+      "path": "accuracy",
+      "unit": "%",
+      "classification": "percentage",
+      "sections": ["overview"]
+    },
+    "heart_rate": {
+      "path": "vitalsMap.vitals.heart_rate",
+      "unit": "bpm",
+      "classification": "heart_rate",
+      "sections": ["vitals", "heart"]
+    },
+    "bp_systolic": {
+      "path": "vitalsMap.vitals.bp_sys",
+      "unit": "mmHg",
+      "classification": "bp_systolic",
+      "sections": ["vitals", "heart"]
+    },
+    "bp_diastolic": {
+      "path": "vitalsMap.vitals.bp_dia",
+      "unit": "mmHg",
+      "classification": "bp_diastolic",
+      "sections": ["vitals", "heart"]
+    },
+    "oxygen_saturation": {
+      "path": "vitalsMap.vitals.oxy_sat_prcnt",
+      "unit": "%",
+      "classification": "oxygen_sat",
+      "sections": ["vitals", "cardiovascular"]
+    },
+    "bmi": {
+      "path": "bodyCompositionData.BMI",
+      "unit": "kg/m²",
+      "classification": "bmi",
+      "sections": ["composition"]
+    },
+    "body_fat": {
+      "path": "vitalsMap.metadata.physiological_scores.bodyfat",
+      "unit": "%",
+      "classification": "body_fat",
+      "sections": ["composition"]
+    },
+    "cardiovascular_endurance": {
+      "path": "exercises[id=235].setList[0].time",
+      "unit": "seconds",
+      "classification": "endurance",
+      "sections": ["fitness", "cardiovascular"]
+    },
+    "stress_index": {
+      "path": "vitalsMap.metadata.heart_scores.stress_index",
+      "unit": "",
+      "classification": "stress",
+      "sections": ["stress", "heart"]
+    },
+    "wellness_score": {
+      "path": "vitalsMap.wellness_score",
+      "unit": "",
+      "classification": "wellness",
+      "sections": ["overview"]
+    }
+  },
+  "classifications": {
+    "percentage": {
+      "excellent": { "min": 90, "max": 100, "color": "#22c55e" },
+      "good": { "min": 70, "max": 89, "color": "#84cc16" },
+      "fair": { "min": 50, "max": 69, "color": "#f59e0b" },
+      "poor": { "min": 0, "max": 49, "color": "#ef4444" }
+    },
+    "heart_rate": {
+      "low": { "min": 0, "max": 60, "color": "#3b82f6" },
+      "normal": { "min": 61, "max": 100, "color": "#22c55e" },
+      "high": { "min": 101, "max": 200, "color": "#ef4444" }
+    },
+    "bp_systolic": {
+      "low": { "min": 0, "max": 90, "color": "#3b82f6" },
+      "normal": { "min": 91, "max": 120, "color": "#22c55e" },
+      "elevated": { "min": 121, "max": 129, "color": "#f59e0b" },
+      "high": { "min": 130, "max": 200, "color": "#ef4444" }
+    },
+    "bp_diastolic": {
+      "low": { "min": 0, "max": 60, "color": "#3b82f6" },
+      "normal": { "min": 61, "max": 80, "color": "#22c55e" },
+      "elevated": { "min": 81, "max": 89, "color": "#f59e0b" },
+      "high": { "min": 90, "max": 150, "color": "#ef4444" }
+    },
+    "bmi": {
+      "underweight": { "min": 0, "max": 18.4, "color": "#3b82f6" },
+      "normal": { "min": 18.5, "max": 24.9, "color": "#22c55e" },
+      "overweight": { "min": 25, "max": 29.9, "color": "#f59e0b" },
+      "obese": { "min": 30, "max": 50, "color": "#ef4444" }
+    },
+    "wellness": {
+      "excellent": { "min": 90, "max": 100, "color": "#22c55e" },
+      "good": { "min": 80, "max": 89, "color": "#84cc16" },
+      "fair": { "min": 70, "max": 79, "color": "#f59e0b" },
+      "poor": { "min": 0, "max": 69, "color": "#ef4444" }
+    }
+  }
+}
